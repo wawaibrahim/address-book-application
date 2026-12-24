@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Address Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Address Book</h1>
+            <p>Manage your contacts in one place.</p>
+        </header>
+
+        <section class="form-section">
+            <h2>Add New Contact</h2>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="tel" id="phone" placeholder="Phone Number" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="text" id="street" placeholder="Street" required>
+                <input type="text" id="state" placeholder="State" required>
+                <input type="text" id="postcode" placeholder="Postcode" required>
+                <textarea id="description" placeholder="Description"></textarea>
+
+                <button type="submit">Add Contact</button>
+            </form>
+        </section>
+
+        <section class="contacts-section">
+            <h2>My Contacts</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search contacts by name..."
+            >
+
+            <div id="contactList"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
